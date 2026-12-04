@@ -14,7 +14,7 @@ Security teams drown in alerts. Raw logs from firewalls, endpoints, and SIEMs ar
 |----------|------------|
 | **Log ingestion** | Parse JSON, syslog, Apache/Nginx access logs, and Windows Event logs into a common schema |
 | **LLM analysis** | Structured threat analysis (summary, severity, confidence, MITRE mapping, remediation) via local Ollama or OpenAI-compatible APIs |
-| **Threat intel** | Enrich IP addresses and domains with reputation data (VirusTotal, AbuseIPDB, or local allow/block lists) |
+| **Threat intel** | Enrich IP addresses and domains with reputation data (VirusTotal, or local allow/block lists) |
 | **Human-in-the-loop** | Analysts can override LLM findings; corrections are saved as few-shot examples for continuous improvement |
 | **Reporting** | Export Markdown, JSON, or SIEM-ready incident reports |
 | **CLI-first** | `cyberllm analyze <logfile>` — works in terminals, CI/CD, and automation |
@@ -162,9 +162,9 @@ CI runs `pytest` + `ruff` on every push via GitHub Actions.
 ## Roadmap
 
 - [x] v0.1.0 — CLI scaffold: log parsing, Ollama/OpenAI providers, Markdown/JSON reports
-- [ ] v0.2.0 — Threat intel enrichment (VirusTotal, AbuseIPDB, local lists)
-- [ ] v0.3.0 — MITRE ATT&CK technique mapping with confidence scoring
-- [ ] v0.4.0 — Human-in-the-loop: analyst corrections saved as few-shot examples
+- [x] v0.2.0 — Threat intel enrichment (VirusTotal, local lists; AbuseIPDB pending)
+- [x] v0.3.0 — MITRE ATT&CK technique mapping with confidence scoring
+- [x] v0.4.0 — Human-in-the-loop: analyst corrections saved as few-shot examples
 - [ ] v0.5.0 — FastAPI web UI for interactive investigation
 - [ ] v1.0.0 — Stable release, Docker image, SIEM webhook output
 
